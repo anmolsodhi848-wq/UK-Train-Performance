@@ -2,10 +2,7 @@
 
 Where do UK train journeys go wrong, how often, and what does it cost? This project turns 31,653 train tickets (January to April 2024) into an interactive Tableau dashboard that answers those questions in a few clicks.
 
-**Live dashboard:** _add your Tableau Public link here_ (publish with File → Save to Tableau Public)
 **Dataset:** [`data/UK_Trains_Clean.csv`](data/UK_Trains_Clean.csv)
-
-![UK Train Performance dashboard](images/dashboard.png)
 
 ## Project Objective
 
@@ -37,6 +34,10 @@ To analyse UK rail journeys from 1 January to 30 April 2024, find out which rout
 4. **Built six views in Tableau** and combined them into one dashboard with filters for month, ticket class, railcard and departure station.
 
 The full list of cleaning steps is on the "Cleaning Log" sheet of [`data/UK_Trains_Clean.xlsx`](data/UK_Trains_Clean.xlsx).
+
+## Dashboard
+
+<img width="1907" height="1022" alt="AdobeExpressPhotos_7955c689b0e54b7fadb11c959e7cfdea_CopyEdited" src="https://github.com/user-attachments/assets/d4ca2f25-0559-49cf-9af5-74d10136b992" />
 
 ## Dashboard Interaction
 
@@ -90,14 +91,6 @@ The dashboard is built around one question: where and when does the service brea
 - Add a longer time range for year-on-year comparison.
 - Add passenger-compensation costs to measure the financial impact of disruption.
 
-## Repository Structure
-
-```
-data/       cleaned dataset (CSV and Excel with Cleaning Log)
-tableau/    calculated fields used in the workbook (add the .twbx here)
-docs/       standalone web version of the dashboard (index.html)
-images/     dashboard screenshots
-```
 
 ## Tools
 

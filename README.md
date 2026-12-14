@@ -95,5 +95,3 @@ The dashboard is built around one question: where and when does the service brea
 ## Tools
 
 Python (pandas) for cleaning, Tableau for the dashboard, Chart.js for the web version.
-
-Built by _your name_. Questions or feedback are welcome, so please open an issue or get in touch.
